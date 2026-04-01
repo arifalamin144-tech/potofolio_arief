@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: rgba(34, 73, 90, 1);
+}
+
+/* Stailing-navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: 22495A;
+}
+
+.container-navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 3px solid white;
+    padding: 12px;
+}
+
+
+.Judul-navbar {
+    color: white;
+    text-shadow: 0px 2px 1px black;
+    height: max-content;
+    background: none;
+}
+
+.Menu-navbar {
+    display: flex;
+    gap: 25px;
+    padding-top: 5px;
+    background: none;
+    height: max-content;
+}
+
+
+.list-navbar {
+    list-style: none;
+    height: max-content;
+    background: none;
+}
+
+.menu-listnavbar {
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 2px 1px black;
+
+}
+
+.button-bars{
+    border: none; 
+    display: none;
+}
+
+.button-bars>i{
+    font-size: 30px;
+    color: white;
+}
+
+
+/* styling hero */
+.container-hero{
+    height: 88vh;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.container-hero3{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.image-hero{
+    width: 600px;
+}
+
+.title-hero{
+    font-size: 70px;
+    color: white;
+    width: 55%;
+    margin-left: 60px;
+    margin-top: 200px;
+    text-align: center;
+}
+
+.hero-namaku{
+    color: white;
+    font-size: 50px;
+    margin-left: 3rem;
+    margin-top: -12.5rem;
+    position: relative;
+    z-index: 100;
+}
+
+.hero-span1{
+    background: linear-gradient(to right, white,#00BCD4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-span2{
+    color: #00BCD4;
+}
+
+.pembatas1{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    z-index: 999;
+}
+
+.menu-listnavbar.active{
+    color: #56D3E2;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    /* Navbar */
+    .Menu-navbar {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: rgba(34, 73, 90, 0.95);
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        display: none;
+        z-index: 100;
+    }
+
+    .Menu-navbar.active {
+        display: flex;
+    }
+
+    .button-bars {
+        display: block;
+        background: none;
+    }
+
+    /* Hero */
+    .container-hero{
+    height: auto;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    }
+
+    .container-hero3 {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        text-align: center;
+    }
+
+    .title-hero {
+        font-size: 35px;
+        width: 90%;
+        margin: 100px auto 20px auto;
+    }
+
+    .image-hero {
+        width: 250px;
+        margin-top: 20px;
+    }
+
+    .hero-namaku {
+        font-size: 28px;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1280px) {
+    /* Hero */
+    .container-hero{
+    height: auto;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    }
+
+    .container-hero3 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .title-hero {
+        font-size: 50px;
+        width: 80%;
+        margin: 150px auto 20px auto;
+    }
+
+    .image-hero {
+        width: 400px;
+    }
+
+    .hero-namaku {
+        font-size: 35px;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+}

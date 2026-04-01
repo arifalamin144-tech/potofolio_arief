@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: rgba(34, 73, 90, 1);
+}
+
+/* Stailing-navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: 22495A;
+}
+
+.container-navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 3px solid white;
+    padding: 12px;
+}
+
+
+.Judul-navbar {
+    color: white;
+    text-shadow: 0px 2px 1px black;
+    height: max-content;
+    background: none;
+}
+
+.Menu-navbar {
+    display: flex;
+    gap: 25px;
+    padding-top: 5px;
+    background: none;
+    height: max-content;
+}
+
+
+.list-navbar {
+    list-style: none;
+    height: max-content;
+    background: none;
+}
+
+.menu-listnavbar {
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 2px 1px black;
+    background: none
+}
+
+.button-bars{
+    border: none; 
+    display: none;
+}
+
+.button-bars>i{
+    font-size: 30px;
+    color: white;
+}
+
+
+
+/* styling about me */
+.container-aboutme{
+    margin-top: 3rem;
+    margin-left: 3rem;
+}
+
+.judul-aboutme{
+    font-size: 60px;
+    color: white;
+    border-bottom: 3px solid white;
+    width: max-content;
+}
+
+.paragraf1-aboutme{
+    font-size: 22px;
+    color: white;
+    margin-top: 20px;
+    width: 70%;
+    line-height: 32px;
+}
+
+.paragraf2-aboutme{
+    font-size: 22px;
+    color: white;
+    margin-top: 20px;
+    width: 40%;
+    line-height: 32px;
+}
+
+.paragraf3-aboutme{
+    font-size: 22px;
+    color: white;
+    margin-top: 20px;
+    width: 40%;
+    line-height: 32px;
+}
+
+.menu-listnavbar.active{
+    color: #56D3E2;
+}
+
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .Menu-navbar {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        background-color: rgba(34, 73, 90, 0.95);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        display: none;
+        z-index: 100;
+    }
+
+    .Menu-navbar.active {
+        display: flex;
+    }
+
+    .button-bars {
+        display: block;
+        background: none;
+    }
+
+    /* About Me */
+    .container-aboutme {
+        margin: 2rem 1rem;
+        text-align: center;
+    }
+
+    .judul-aboutme {
+        font-size: 35px;
+        margin: 0 auto;
+    }
+
+    .paragraf1-aboutme,
+    .paragraf2-aboutme,
+    .paragraf3-aboutme {
+        font-size: 16px;
+        width: 100%;
+        line-height: 28px;
+    }
+
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .container-aboutme {
+        margin: 3rem 2rem;
+    }
+
+    .judul-aboutme {
+        font-size: 45px;
+    }
+
+    .paragraf1-aboutme {
+        width: 90%;
+        font-size: 18px;
+    }
+
+    .paragraf2-aboutme,
+    .paragraf3-aboutme {
+        width: 70%;
+        font-size: 18px;
+    }
+
+}

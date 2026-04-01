@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: rgba(34, 73, 90, 1);
+}
+
+/* Stailing-navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: 22495A;
+}
+
+.container-navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 3px solid white;
+    padding: 12px;
+}
+
+
+.Judul-navbar {
+    color: white;
+    text-shadow: 0px 2px 1px black;
+    height: max-content;
+    background: none;
+}
+
+.Menu-navbar {
+    display: flex;
+    gap: 25px;
+    padding-top: 5px;
+    background: none;
+    height: max-content;
+}
+
+
+.list-navbar {
+    list-style: none;
+    height: max-content;
+    background: none;
+}
+
+.menu-listnavbar {
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 2px 1px black;
+    background: none
+}
+
+.button-bars{
+    border: none; 
+    display: none;
+}
+
+.button-bars>i{
+    font-size: 30px;
+    color: white;
+}
+
+
+/* stayling-skils */
+.judul-skils{
+    color: white;
+    font-size: 60px;
+    margin-top: 1.5rem;
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    letter-spacing: 3px;
+    border: 2px solid white;
+    width: max-content;
+    border-radius: 50px;
+}
+
+.container-judul{
+    display: flex;
+    justify-content: center;        
+}
+
+.container-cardskils{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 4rem;
+    flex-wrap: wrap; /* INI YANG PENTING */
+}
+
+.card-skils1{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils1{
+    width: 100%;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-figma{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+.container-imagecardskils2{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils2{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils2{
+    width: 70px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-HTML{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+.container-imagecardskils3{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils3{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils3{
+    width: 70px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-css{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+
+
+.container-imagecardskils4{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils4{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils4{
+    width: 95px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-Javascript{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+.container-cardskils2{
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+    gap: 30px;
+    flex-wrap: wrap; /* INI YANG PENTING */
+}
+
+.container-imagecardskils5{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils5{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils5{
+    width: 70px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-ReactJS{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+.container-imagecardskils6{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils6{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils6{
+    width: 95px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-MySQL{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+
+
+
+
+.container-imagecardskils7{
+    display: flex;
+    justify-content: center;
+    background: none;
+    align-items: center;
+    height: 100%;
+}
+
+.card-skils7{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, #D9D9D9,#D0D0D0,#737373);
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.img-cardskils7{
+    width: 70px;
+    object-fit: contain;
+    height: 100%;
+    background: none;
+    border-radius: 20px;
+}
+
+.judulcard-ExpressJS{
+    background: none;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+.menu-listnavbar.active{
+    color: #56D3E2;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .Menu-navbar {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        background-color: rgba(34, 73, 90, 0.95);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        display: none;
+        z-index: 100;
+    }
+
+    .Menu-navbar.active {
+        display: flex;
+    }
+
+    .button-bars {
+        display: block;
+        background: none;
+    }
+
+}

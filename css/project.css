@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: rgba(34, 73, 90, 1);
+}
+
+/* Stailing-navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: 22495A;
+}
+
+.container-navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 3px solid white;
+    padding: 12px;
+}
+
+
+.Judul-navbar {
+    color: white;
+    text-shadow: 0px 2px 1px black;
+    height: max-content;
+    background: none;
+}
+
+.Menu-navbar {
+    display: flex;
+    gap: 25px;
+    padding-top: 5px;
+    background: none;
+    height: max-content;
+}
+
+
+.list-navbar {
+    list-style: none;
+    height: max-content;
+    background: none;
+}
+
+.menu-listnavbar {
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 2px 1px black;
+    background: none
+}
+
+.button-bars{
+    border: none; 
+    display: none;
+}
+
+.button-bars>i{
+    font-size: 30px;
+    color: white;
+}
+
+
+/*Styling-project*/
+.section-project{
+    height: 160vh;
+    background-color: rgba(34, 73, 90, 1);
+}
+.judul-project{
+    color: white;
+    font-size: 60px;
+    margin-top: 1.5rem;
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    letter-spacing: 3px;
+    border: 2px solid white;
+    width: max-content;
+    border-radius: 50px;
+}
+
+.container-judul{
+    display: flex;
+    justify-content: center;        
+}
+
+.container-cardproject{
+    display: flex;
+    justify-content: center;  
+    gap: 20px;
+    margin-top: 3rem;    
+    margin-left: 60px;
+    margin-right: 60px;   
+}
+
+.card-project1{
+    padding: 30px;
+    width: 550px;
+    height: 900px;
+    background: linear-gradient(to bottom, #D9D9D9, #D0D0D0, #737373);
+    border-radius: 20px;
+    height: auto;
+}
+
+.container-imageproject1{
+    overflow: hidden;
+    border-radius: 15px;
+    background: none;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.imge-project1{
+    width: 100%;
+}
+
+.judul-project1{
+    background: none;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    margin-top: 15px;
+}
+
+.container-pembatasproject1{
+    display: flex;
+    justify-content: center;
+    background: none;
+    margin-top: 6px;
+}
+
+.pembatas-project1{
+    padding: 4px;
+    background-color: white;
+    width: 70%;
+    border-radius: 5px;
+}
+
+.paragraf-project1{
+    background: none;
+    margin-top: 2rem;
+    color: white;
+    font-size: 20px;
+}
+
+
+
+.card-project2{
+    padding: 30px;
+    width: 550px;
+    background: linear-gradient(to bottom, #D9D9D9, #D0D0D0, #737373);
+    border-radius: 20px;
+    height: auto;
+}
+
+.container-imageproject2{
+    overflow: hidden;
+    border-radius: 15px;
+    background: none;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.imge-project2{
+    width: 100%;
+}
+
+.judul-project2{
+    background: none;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    margin-top: 15px;
+}
+
+.container-pembatasproject2{
+    display: flex;
+    justify-content: center;
+    background: none;
+    margin-top: 6px;
+}
+
+.pembatas-project2{
+    padding: 4px;
+    background-color: white;
+    width: 70%;
+    border-radius: 5px;
+}
+
+.paragraf-project2{
+    background: none;
+    margin-top: 2rem;
+    color: white;
+    font-size: 20px;
+}
+
+
+
+.card-project3{
+    padding: 30px;
+    width: 550px;
+    background: linear-gradient(to bottom, #D9D9D9, #D0D0D0, #737373);
+    border-radius: 20px;
+    height: auto;
+}
+
+.container-imageproject3{
+    overflow: hidden;
+    border-radius: 15px;
+    background: none;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.imge-project3{
+    width: 100%;
+}
+
+.judul-project3{
+    background: none;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    margin-top: 15px;
+}
+
+.container-pembatasproject3{
+    display: flex;
+    justify-content: center;
+    background: none;
+    margin-top: 6px;
+}
+
+.pembatas-project3{
+    padding: 4px;
+    background-color: white;
+    width: 70%;
+    border-radius: 5px;
+}
+
+.paragraf-project3{
+    background: none;
+    margin-top: 2rem;
+    color: white;
+    font-size: 20px;
+}
+
+.menu-listnavbar.active{
+    color: #56D3E2;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .Menu-navbar {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        background-color: rgba(34, 73, 90, 0.95);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        display: none;
+        z-index: 100;
+    }
+
+    .Menu-navbar.active {
+        display: flex;
+    }
+
+    .button-bars {
+        display: block;
+        background: none;
+    }
+
+    /* Judul */
+    .judul-project {
+        font-size: 30px;
+        padding: 8px 25px;
+    }
+
+    /* Container */
+    .container-cardproject {
+        margin: 2rem 1rem;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Card */
+    .card-project1,
+    .card-project2,
+    .card-project3 {
+        width: 80%;
+        padding: 20px;
+        height: auto;
+    }
+
+    /* Text */
+    .judul-project1,
+    .judul-project2,
+    .judul-project3 {
+        font-size: 24px;
+    }
+
+    .paragraf-project1,
+    .paragraf-project2,
+    .paragraf-project3 {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .container-cardproject {
+        margin: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .card-project1,
+    .card-project2,
+    .card-project3 {
+        width: 45%;
+    }
+
+    .judul-project {
+        font-size: 45px;
+    }
+
+}
